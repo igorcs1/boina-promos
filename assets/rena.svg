@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 150">
+<defs><linearGradient id="rb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b5793f"/><stop offset="1" stop-color="#8a5426"/></linearGradient></defs>
+<!-- antlers -->
+<g stroke="#6b3f1c" stroke-width="5" stroke-linecap="round" fill="none">
+<path d="M48 34 Q40 20 44 6 M44 20 L32 16 M43 12 L36 4"/>
+<path d="M74 34 Q82 20 78 6 M78 20 L90 16 M79 12 L86 4"/>
+</g>
+<!-- ears -->
+<ellipse cx="36" cy="44" rx="12" ry="6" transform="rotate(-25 36 44)" fill="#a56a34"/>
+<ellipse cx="86" cy="44" rx="12" ry="6" transform="rotate(25 86 44)" fill="#a56a34"/>
+<ellipse cx="36" cy="44" rx="7" ry="3" transform="rotate(-25 36 44)" fill="#e7b98a"/>
+<ellipse cx="86" cy="44" rx="7" ry="3" transform="rotate(25 86 44)" fill="#e7b98a"/>
+<!-- legs -->
+<rect x="36" y="118" width="10" height="24" rx="4" fill="#7a4a20"/>
+<rect x="54" y="120" width="10" height="24" rx="4" fill="#8a5426"/>
+<rect x="72" y="118" width="10" height="24" rx="4" fill="#7a4a20"/>
+<rect x="38" y="136" width="8" height="7" rx="2" fill="#2b1a10"/>
+<rect x="56" y="138" width="8" height="7" rx="2" fill="#2b1a10"/>
+<rect x="74" y="136" width="8" height="7" rx="2" fill="#2b1a10"/>
+<!-- tail -->
+<ellipse cx="18" cy="96" rx="7" ry="5" transform="rotate(-30 18 96)" fill="#f3e2c8"/>
+<!-- body -->
+<ellipse cx="56" cy="104" rx="40" ry="24" fill="url(#rb)"/>
+<ellipse cx="58" cy="114" rx="24" ry="11" fill="#e9cfa8"/>
+<!-- neck -->
+<path d="M64 100 Q66 70 78 58 L96 70 Q86 84 84 104 Z" fill="#a56a34"/>
+<!-- head -->
+<ellipse cx="76" cy="52" rx="24" ry="22" fill="url(#rb)"/>
+<ellipse cx="94" cy="62" rx="15" ry="11" transform="rotate(15 94 62)" fill="#e9cfa8"/>
+<circle cx="70" cy="46" r="3.4" fill="#1c1220"/><circle cx="71" cy="45" r="1.1" fill="#fff"/>
+<circle cx="86" cy="46" r="3.4" fill="#1c1220"/><circle cx="87" cy="45" r="1.1" fill="#fff"/>
+<ellipse cx="103" cy="60" rx="6.5" ry="5.5" fill="#e8354a" stroke="#b3122a" stroke-width="1.2"/>
+<circle cx="101" cy="58" r="1.8" fill="#ffb3bd"/>
+<path d="M92 68 Q96 71 100 68" stroke="#7a4a20" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<!-- scarf -->
+<path d="M66 78 Q80 88 96 78 L98 86 Q80 96 64 86 Z" fill="#d5283b"/>
+<path d="M90 86 L96 108 L86 106 L84 88 Z" fill="#c8203a"/>
+<!-- bell collar hint -->
+<circle cx="80" cy="90" r="4" fill="#ffd23f" stroke="#b8860b" stroke-width="1"/>
+</svg>
