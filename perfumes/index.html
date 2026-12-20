@@ -117,14 +117,14 @@ main{max-width:460px;margin:0 auto;padding:14px 18px 88px}
 }
 .badge{
   position:relative;
-  width:136px;
-  height:136px;
-  margin:18px 0 10px;
+  width:88px;
+  height:88px;
+  margin:10px 0 8px;
 }
 .badge::before{
   content:"";
   position:absolute;
-  inset:-14px;
+  inset:-10px;
   border-radius:50%;
   background:radial-gradient(closest-side, rgba(255,216,102,.45), transparent 72%);
   opacity:.85;
@@ -132,8 +132,8 @@ main{max-width:460px;margin:0 auto;padding:14px 18px 88px}
 .badge img{
   position:relative;
   z-index:1;
-  width:136px;
-  height:136px;
+  width:88px;
+  height:88px;
   border-radius:50%;
   display:block;
   border:2.5px solid rgba(255,216,102,.85);
@@ -142,10 +142,10 @@ main{max-width:460px;margin:0 auto;padding:14px 18px 88px}
 .gorro{
   position:absolute;
   z-index:3;
-  width:84px;
+  width:56px;
   height:auto;
-  top:-28px;
-  left:-4px;
+  top:-18px;
+  left:-3px;
   transform-origin:38% 82%;
   transform:rotate(-16deg);
   animation:hatWiggle 4.2s ease-in-out infinite;
@@ -207,7 +207,7 @@ h1 span{color:#ffd866}
   line-height:1.38;
   color:rgba(255,255,255,.93);
   max-width:340px;
-  margin-bottom:15px;
+  margin-bottom:14px;
 }
 .sub b{color:#ffd866;font-weight:800}
 
@@ -261,31 +261,14 @@ h1 span{color:#ffd866}
 /* Microcopy de confiança imediata (CupomMania + Cuponito) */
 .trust{
   margin-top:10px;
-  font-size:12.5px;
+  font-size:13px;
   font-weight:500;
-  color:rgba(255,255,255,.9);
+  line-height:1.38;
+  max-width:340px;
+  color:rgba(255,255,255,.93);
   text-align:center;
 }
 
-/* Badges de lojas oficiais */
-.stores{
-  margin-top:14px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:8px;
-  flex-wrap:wrap;
-}
-.store-tag{
-  font-size:11.5px;
-  font-weight:800;
-  padding:5px 11px;
-  border-radius:999px;
-  background:rgba(255,255,255,.12);
-  border:1px solid rgba(255,255,255,.22);
-  color:#fff;
-  letter-spacing:.02em;
-}
 
 /* Segunda dobra: blocos limpos, alto contraste */
 .panel{
@@ -486,26 +469,20 @@ footer{
     <circle cx="206" cy="110" r="22" fill="url(#pom)"/>
   </g>
 </svg>
-      <img src="../assets/b-perfumes.webp" alt="Grupo Perfumes Boina Promoções" width="136" height="136">
+      <img src="../assets/b-perfumes.webp" alt="Grupo Perfumes Boina Promoções" width="88" height="88">
     </div>
 
     <div class="pill"><span class="dot" aria-hidden="true"></span>Grupo ativo · Perfumes em oferta hoje</div>
 
-    <h1>PERFUMES EM <span>OFERTA</span><br>NO SEU WHATSAPP</h1>
+    <h1>GRUPO GRÁTIS DE <span>PERFUMES</span><br>NO SEU WHATSAPP</h1>
     <p class="sub">Alertas de perfumes importados, árabes e presentes de Natal no <b>Mercado Livre e Shopee</b>. Compra direto na loja oficial.</p>
 
-    <a id="entrar" class="btn" href="https://chat.whatsapp.com/Luh761jOh0WHXrJWefIuOk" data-lead="LP-PERFUMES">
+    <a id="entrar" class="btn" href="https://chat.whatsapp.com/Luh761jOh0WHXrJWefIuOk" data-lead="LP-PERFUMES-vA">
       <svg class="wa" viewBox="0 0 32 32" width="24" height="24" aria-hidden="true" focusable="false"><path fill="#fff" d="M16.04 3C8.86 3 3.04 8.82 3.04 16c0 2.3.6 4.54 1.74 6.52L3 29l6.68-1.75A12.94 12.94 0 0 0 16.04 29c7.18 0 13-5.82 13-13S23.22 3 16.04 3Zm0 23.68c-2.02 0-4-.54-5.72-1.56l-.41-.24-3.96 1.04 1.06-3.86-.27-.43A10.64 10.64 0 0 1 5.36 16c0-5.89 4.79-10.68 10.68-10.68S26.72 10.11 26.72 16 21.93 26.68 16.04 26.68Zm5.86-7.99c-.32-.16-1.9-.94-2.19-1.05-.3-.11-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.26-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.6-1.91-1.79-2.23-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.56.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.69s1.16 3.12 1.32 3.34c.16.21 2.28 3.48 5.52 4.88.77.33 1.37.53 1.84.68.77.24 1.48.21 2.04.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.13-.3-.21-.62-.38Z"/></svg>
       <span>Entrar no grupo grátis →</span>
     </a>
 
-    <p class="trust">🔒 Grátis · Só admins postam · Saia quando quiser</p>
-
-    <div class="stores" aria-label="Lojas monitoradas">
-      <span class="store-tag">Mercado Livre</span>
-      <span class="store-tag">Shopee</span>
-      <span class="store-tag">Link direto da loja oficial</span>
-    </div>
+    <p class="trust">É um grupo grátis no WhatsApp. Toque no botão e confirme em Entrar no grupo.</p>
   </section>
 
   <section class="panel" aria-labelledby="como-funciona">
@@ -596,7 +573,7 @@ footer{
 </main>
 
 <div id="sticky" class="sticky" aria-hidden="true">
-  <a class="btn" href="https://chat.whatsapp.com/Luh761jOh0WHXrJWefIuOk" data-lead="LP-PERFUMES" tabindex="-1">
+  <a class="btn" href="https://chat.whatsapp.com/Luh761jOh0WHXrJWefIuOk" data-lead="LP-PERFUMES-vA" tabindex="-1">
     <svg class="wa" viewBox="0 0 32 32" width="24" height="24" aria-hidden="true" focusable="false"><path fill="#fff" d="M16.04 3C8.86 3 3.04 8.82 3.04 16c0 2.3.6 4.54 1.74 6.52L3 29l6.68-1.75A12.94 12.94 0 0 0 16.04 29c7.18 0 13-5.82 13-13S23.22 3 16.04 3Zm0 23.68c-2.02 0-4-.54-5.72-1.56l-.41-.24-3.96 1.04 1.06-3.86-.27-.43A10.64 10.64 0 0 1 5.36 16c0-5.89 4.79-10.68 10.68-10.68S26.72 10.11 26.72 16 21.93 26.68 16.04 26.68Zm5.86-7.99c-.32-.16-1.9-.94-2.19-1.05-.3-.11-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.26-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.6-1.91-1.79-2.23-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.56.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.69s1.16 3.12 1.32 3.34c.16.21 2.28 3.48 5.52 4.88.77.33 1.37.53 1.84.68.77.24 1.48.21 2.04.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.13-.3-.21-.62-.38Z"/></svg>
     <span>Entrar no grupo grátis →</span>
   </a>
