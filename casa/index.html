@@ -236,13 +236,16 @@ h1{margin:12px 0 6px}
 <div class="sticky" id="sticky" aria-hidden="true"><a class="btn" href="https://chat.whatsapp.com/LYP9ajHh6W4IQXe5bqCZQ0" data-lead="LP-CASA" tabindex="-1"><svg class="wa-ic" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="12" fill="#25D366"/><path fill="#fff" d="M17.05 14.13c-.29-.15-1.72-.85-1.99-.95-.27-.1-.46-.15-.66.15-.2.3-.76.95-.93 1.14-.17.2-.34.22-.63.08-.29-.15-1.24-.46-2.36-1.46-.87-.78-1.46-1.74-1.63-2.03-.17-.3-.02-.46.13-.6.13-.13.29-.35.44-.52.15-.17.2-.3.29-.5.1-.2.05-.37-.02-.52-.08-.15-.66-1.59-.91-2.18-.24-.57-.48-.5-.66-.5h-.56c-.2 0-.52.07-.79.37-.27.3-1.03 1.01-1.03 2.46s1.06 2.85 1.2 3.05c.15.2 2.08 3.18 5.05 4.46.7.3 1.25.49 1.68.62.71.23 1.35.19 1.86.12.57-.09 1.74-.71 1.99-1.4.24-.69.24-1.28.17-1.4-.07-.12-.27-.2-.56-.34zM12.04 21.3h-.01a9.3 9.3 0 0 1-4.74-1.3l-.34-.2-3.53.93.94-3.44-.22-.35a9.28 9.28 0 0 1-1.42-4.95c0-5.13 4.18-9.31 9.32-9.31a9.26 9.26 0 0 1 6.59 2.73 9.25 9.25 0 0 1 2.72 6.59c0 5.13-4.18 9.3-9.31 9.3zm7.93-17.23A11.18 11.18 0 0 0 12.04 0C5.85 0 .81 5.04.81 11.23c0 1.98.52 3.91 1.5 5.61L.72 22.68l5.98-1.57a11.2 11.2 0 0 0 5.34 1.36h.01c6.18 0 11.22-5.04 11.22-11.23 0-3-1.17-5.82-3.3-7.94z"/></svg>Entrar no grupo grátis <span aria-hidden="true">→</span></a></div>
 <script>
 (function(){
-  var go=false;
+  // Link do WhatsApp abre nativo no toque (sem bloquear o clique). Lead dispara de forma sincrona.
+  // Trava de 2 s evita Lead duplicado em toque duplo; zera ao voltar para a pagina (pageshow).
+  var lastLead=0;
+  window.addEventListener('pageshow',function(){ lastLead=0; });
   document.addEventListener('click',function(e){
     var a=e.target.closest('a[data-lead]'); if(!a)return;
-    e.preventDefault(); if(go)return; go=true;
-    var url=a.getAttribute('href');
+    var t=Date.now();
+    if(lastLead && t-lastLead<2000)return;
+    lastLead=t;
     try{ fbq('track','Lead',{content_name:a.getAttribute('data-lead')}); }catch(err){}
-    setTimeout(function(){ window.location.href=url; },300);
   });
 })();
 </script>

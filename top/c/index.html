@@ -599,13 +599,16 @@ h1{font-size:clamp(27px,7.4vw,34px);margin-bottom:12px}
 
 <script>
 (function(){
-  var go=false;
+  // Link do WhatsApp abre nativo no toque (sem bloquear o clique). Lead dispara de forma sincrona.
+  // Trava de 2 s evita Lead duplicado em toque duplo; zera ao voltar para a pagina (pageshow).
+  var lastLead=0;
+  window.addEventListener('pageshow',function(){ lastLead=0; });
   document.addEventListener('click',function(e){
     var a=e.target.closest('a[data-lead]'); if(!a)return;
-    e.preventDefault(); if(go)return; go=true;
-    var url=a.getAttribute('href');
+    var t=Date.now();
+    if(lastLead && t-lastLead<2000)return;
+    lastLead=t;
     try{ fbq('track','Lead',{content_name:a.getAttribute('data-lead')}); }catch(err){}
-    setTimeout(function(){ window.location.href=url; },300);
   });
 })();
 </script>
